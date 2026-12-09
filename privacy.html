@@ -5,16 +5,39 @@
 <style>body{font-family:system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}</style>
 </head>
 <body>
-<h1>Privacy Policy</h1>
-<p><em>Last updated: December 8, 2026</em></p>
-<p>Daily News Shorts ("the app") is a personal tool, used only by its owner, that uploads videos to the owner's own YouTube channel.</p>
-<h2>Data the app accesses</h2>
-<p>The app asks for one Google permission, <code>youtube.upload</code>, which lets it upload videos to the YouTube channel that authorized it. It does not read, collect or store any other Google user data, such as email, contacts, viewing history or analytics.</p>
-<h2>How data is used and stored</h2>
-<p>The authorization token is stored privately in the owner's own computing environment and is used only to upload the owner's videos. No data is sold, shared with third parties or used for advertising.</p>
-<h2>YouTube and Google</h2>
-<p>The app uses YouTube API Services. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You can remove the app's access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
-<h2>Contact</h2>
+<h1>Privacy Policy – Daily News Shorts</h1>
+<p><em>Last updated: December 9, 2026</em></p>
+<p>This policy explains what data Daily News Shorts ("the app") accesses, how it uses that data, and how it stores, shares and deletes it. The app is a personal tool, used only by its owner, that uploads automatically made videos to the owner's own YouTube channel.</p>
+
+<h2>1. Data the app accesses</h2>
+<p>The app uses Google OAuth to request one scope:</p>
+<ul>
+<li><code>https://www.googleapis.com/auth/youtube.upload</code>: lets the app upload videos to the YouTube channel that gave permission.</li>
+</ul>
+<p>When you authorize the app, Google issues it an OAuth access token and a refresh token. The app does <strong>not</strong> collect or read your name, email address, contacts, viewing history, subscriptions, comments, analytics or any other Google user data.</p>
+
+<h2>2. How the data is used</h2>
+<p>The app uses the OAuth tokens only to call the YouTube Data API's <code>videos.insert</code> method. This uploads videos the app has made, with their title, description, tags and publishing time. The tokens are used for nothing else.</p>
+
+<h2>3. How the data is stored and protected</h2>
+<p>The refresh token is stored as a private, access-restricted setting in the owner's own cloud environment and is sent only over encrypted (HTTPS) connections to Google's servers. Access tokens are short-lived and are not kept after use.</p>
+
+<h2>4. Sharing</h2>
+<p>The app does not sell, rent, share or transfer Google user data to any third party. It does not use the data for advertising, profiling or training of AI models.</p>
+
+<h2>5. Retention and deletion</h2>
+<p>The refresh token is kept only while the app is in use. You can remove the app's access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Doing so makes the stored token invalid immediately, and the owner then deletes it. To ask for deletion, contact the address below.</p>
+
+<h2>6. Google API Services User Data Policy</h2>
+<p>Daily News Shorts' use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+
+<h2>7. YouTube API Services</h2>
+<p>The app uses YouTube API Services. By using the app you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> applies.</p>
+
+<h2>8. Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with an updated date.</p>
+
+<h2>9. Contact</h2>
 <p>CONTACT_EMAIL</p>
 </body>
 </html>
